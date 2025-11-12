@@ -1,11 +1,13 @@
-# Templates
+# Route Groups
 
-Testing how templates work in nextjs
+Testing Route groups in nextjs
 
 ## Learning
 
-Template files are similar to layouts. The difference is layout file renders once for the pages that use it, where template file renders each time switching between pages that use it.
+Route groups are used to group similar routes. It adds an extra layer for multiple routes to share same layout without having extra route segment.
 
 ## Use case
 
-Template files can be used to log analytics or change states in client components
+Organize folder structure for convenience
+
+Add extra layer to share same layout for grouped routes
