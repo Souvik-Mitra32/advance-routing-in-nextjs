@@ -1,13 +1,13 @@
-# Route Groups
+# Parallet Routes
 
-Testing Route groups in nextjs
+Testing how parallel routes work in nextjs
 
 ## Learning
 
-Route groups are used to group similar routes. It adds an extra layer for multiple routes to share same layout without having extra route segment.
+Parallel routes are used to render views from different routes at once. Such as inbox & chat, two panels with separate URLs.
 
 ## Use case
 
-Organize folder structure for convenience
+To render views from different routes on the same page.
 
-Add extra layer to share same layout for grouped routes
+To use separate loading, caching, error of multiple segments on the same page.
