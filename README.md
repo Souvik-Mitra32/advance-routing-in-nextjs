@@ -1,11 +1,11 @@
-# Intercepting Routes
+# Route Handlers
 
-Testing how Intercepting routes work in nextjs
+Testing Route handlers in nextjs
 
 ## Learning
 
-Intercepting routes are used to load a route from a different section of an application within the current layout. It is helpful to display view of a different route inside the current route without switching the context. This works only during soft navigating within the application. Hard refresh or manual navigation will not show intercepting route.
+Route handlers are used to create APIs that returns json object as a response.
 
 ## Use case
 
-To load a different route within the current layout.
+To create APIs.

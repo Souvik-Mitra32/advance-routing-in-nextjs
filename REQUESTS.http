@@ -1,0 +1,18 @@
+GET http://localhost:3000/posts?userId=1&query=02
+
+###
+GET http://localhost:3000/posts/1
+
+###
+DELETE http://localhost:3000/posts/1
+
+###
+
+POST http://localhost:3000/posts
+Content-Type: "application/json"
+
+{
+    "title": "title 03",
+    "body": "body 03",
+    "userId": 4
+}
