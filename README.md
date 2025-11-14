@@ -1,13 +1,11 @@
-# Parallet Routes
+# Intercepting Routes
 
-Testing how parallel routes work in nextjs
+Testing how Intercepting routes work in nextjs
 
 ## Learning
 
-Parallel routes are used to render views from different routes at once. Such as inbox & chat, two panels with separate URLs.
+Intercepting routes are used to load a route from a different section of an application within the current layout. It is helpful to display view of a different route inside the current route without switching the context. This works only during soft navigating within the application. Hard refresh or manual navigation will not show intercepting route.
 
 ## Use case
 
-To render views from different routes on the same page.
-
-To use separate loading, caching, error of multiple segments on the same page.
+To load a different route within the current layout.
